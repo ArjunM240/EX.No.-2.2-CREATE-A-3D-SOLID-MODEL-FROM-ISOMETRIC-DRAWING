@@ -1,5 +1,7 @@
 # EX.No.-2.2 CREATE A 3D SOLID MODEL FROM ISOMETRIC DRAWING
-## Date :
+## Name : ARJUN M 
+## Reg no. : 26017171
+## Date :16/10/2026
 
 ## AIM: 
 
